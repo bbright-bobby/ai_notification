@@ -63,11 +63,11 @@ $env:LOCAL_WEATHER_API_URL = "http://localhost:8080/weather"
 $env:PORT = "8081"
 
 # Optional DB connection for festival lookup
-$env:DB_HOST = "15.206.128.228"
-$env:DB_PORT = "5432"
-$env:DB_USER = "postgres"
-$env:DB_PASSWORD = "psql"
-$env:DB_NAME = "postgres"
+$env:DB_HOST = ""
+$env:DB_PORT = ""
+$env:DB_USER = ""
+$env:DB_PASSWORD = ""
+$env:DB_NAME = ""
 
 # Optional AI agent config (DigitalOcean agent used in code)
 $env:DIGITALOCEAN_AGENT_ENDPOINT = "https://..."
